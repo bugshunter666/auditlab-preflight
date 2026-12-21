@@ -1,0 +1,16 @@
+{
+  "id": "F-1",
+  "title": "The registrar can withdraw funds registered to other accounts",
+  "summary": "withdraw sends ether to the caller without checking what that caller registered. The registrar role exists to record deposits for other accounts, and the balance it can take is every registered account's ether at once.",
+  "impact": "direct loss of user funds",
+  "asset": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "chain_id": 31337,
+  "reproduction": "auditlab callsim --scenario scenarios/drain.json",
+  "gate": {
+    "intended": {"verdict": "clear", "evidence": "The documentation says the registrar records deposits for other accounts and never says it may spend them."},
+    "harness": {"verdict": "clear", "evidence": "The scenario runs against a fork of the deployed proxy, seeded by the same deposit path a user takes."},
+    "exploitable": {"verdict": "clear", "evidence": "Any holder of REGISTRAR_ROLE calls withdraw(amount) and receives the contract's ether, which is the sum of every registered account's deposit."},
+    "in_scope": {"verdict": "clear", "evidence": "The proxy is in scope per scope.json; the implementation is reachable through it."},
+    "known": {"verdict": "clear", "evidence": "The corpus has three known issues and none of them is this: the fee setter, a missing event, and a gas note."}
+  }
+}

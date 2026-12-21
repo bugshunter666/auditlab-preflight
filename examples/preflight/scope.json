@@ -1,0 +1,17 @@
+{
+  "program": "Example Registry",
+  "platform": "example",
+  "source_url": "https://example.org/scope",
+  "checked_at": "2026-12-20",
+  "assets": [
+    {"kind": "contract", "chain_id": 31337, "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+     "in_scope": true, "notes": "the proxy and everything behind it"},
+    {"kind": "contract", "chain_id": 31337, "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+     "in_scope": false, "notes": "the implementation is in scope only through the proxy"},
+    {"kind": "domain", "domain": "*.example.org", "in_scope": true}
+  ],
+  "rules": [
+    "one finding per report",
+    "no testing against mainnet deployments of this contract"
+  ]
+}

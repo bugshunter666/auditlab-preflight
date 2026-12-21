@@ -1,0 +1,16 @@
+{
+  "id": "F-2",
+  "title": "The owner can sweep the whole balance",
+  "summary": "sweep sends the contract's ether to an address the owner names.",
+  "impact": "direct loss of user funds",
+  "asset": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "chain_id": 31337,
+  "reproduction": "auditlab callsim --scenario scenarios/drain.json",
+  "gate": {
+    "intended": {"verdict": "blocked", "evidence": "sweep is the documented owner escape hatch, named and explained in the contract's own comments."},
+    "harness": {"verdict": "clear", "evidence": "The scenario is correct."},
+    "exploitable": {"verdict": "clear", "evidence": "The owner can call it, which is the point of the function."},
+    "in_scope": {"verdict": "clear", "evidence": "In scope."},
+    "known": {"verdict": "clear", "evidence": "Not in the corpus."}
+  }
+}

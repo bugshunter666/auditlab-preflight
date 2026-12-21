@@ -1,0 +1,41 @@
+auditlab pre-flight licence
+Copyright (c) 2026 Ahmed Ayman. All rights reserved.
+
+This licence covers the files in this repository, and nothing else.
+
+1. What you may do
+
+   Use, copy and modify these files for any purpose, including paid audit and
+   bug bounty work you deliver to clients, on any number of machines you
+   personally work on. Read them, quote them, and learn from them.
+
+2. What you may not do
+
+   - Redistribute the files, in whole or in part, or a modified copy, as a
+     product, template, course or package, whether paid or free.
+   - Sell them, or anything derived from them.
+   - Use them to run a competing hosted service.
+   - Remove this licence or the copyright notice.
+
+3. The paid lab is not covered
+
+   This licence covers only the files in this repository. The full auditlab
+   build, sold at https://auditlab-dkm.pages.dev, has its own commercial
+   licence and is not licensed under this one.
+
+4. No warranty
+
+   THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+   FILES OR THEIR USE.
+
+5. No legal advice
+
+   A tool that reads a scope file or a payout table does not decide what you may
+   submit or what you will be paid. Those decisions belong to you and to the
+   program you are working with.
+
+6. This is not an OSI open source licence. Permission is granted only as stated
+   above.

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auditlab-preflight"
+version = "1.0.0+preflight"
+description = "The four pre-flight checks from auditlab: scope, duplicates, the gate, and the program's own severity table."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-Auditlab-Preflight"
+license-files = ["LICENSE"]
+authors = [{name = "Ahmed Ayman", email = "ahmedayman1234dsa@gmail.com"}]
+keywords = ["ethereum", "solidity", "audit", "bug-bounty", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Security",
+]
+
+[project.scripts]
+auditlab-preflight = "auditlab.cli:main"
+
+[project.urls]
+Homepage = "https://auditlab-dkm.pages.dev"
+Issues = "https://github.com/bugshunter666/auditlab-preflight/issues"
+
+[tool.setuptools]
+packages = ["auditlab"]

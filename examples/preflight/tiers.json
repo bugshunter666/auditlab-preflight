@@ -1,0 +1,11 @@
+{
+  "program": "Example Registry",
+  "source_url": "https://example.org/impacts",
+  "tiers": [
+    {"name": "Critical", "amount_usd": 50000,
+     "impacts": ["direct loss of user funds", "permanent freezing of user funds"]},
+    {"name": "High", "amount_usd": 10000,
+     "impacts": ["temporary freezing of funds", "theft of unclaimed yield"]},
+    {"name": "Low", "amount_usd": 1000, "impacts": ["griefing without loss of funds"]}
+  ]
+}
