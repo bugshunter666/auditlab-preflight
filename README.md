@@ -4,6 +4,10 @@
 
 This repository is the free half of auditlab: four commands that run with no key, no network and no dependencies. The other half, which reads the chain and writes the report, is the paid lab at **https://auditlab-dkm.pages.dev**.
 
+[<img src="docs/demo/poster.jpg" width="760" alt="auditlab in a terminal: the gate blocking a finding">](docs/demo/auditlab-promo-1920x1080.mp4)
+
+**[Watch the demo](docs/demo/auditlab-promo-1920x1080.mp4)**, 70 seconds with sound, 5.9 MB. It runs `claims` against a chain, `gate` blocking a finding so the report is not written, and `callsim` showing the withdrawal the finding is about.
+
 ```console
 $ git clone https://github.com/bugshunter666/auditlab-preflight
 $ cd auditlab-preflight
@@ -274,5 +278,6 @@ The source is the 1.0.0 tree of the paid lab with the paid half removed.
 - **Trimmed:** `cli.py` and `render.py` carry only the four commands and their output. `finding.py` holds the finding loader that the paid build keeps beside its report generator.
 - **Written for this build:** `tests/test_preflight.py` collects the gate, scope, severity and duplicate tests that ship with the full lab and adds the finding-loader cases. `install.sh` and `pyproject.toml` install this package alone; the full lab also installs two sibling tools from their tags.
 - **Screenshots:** taken from https://auditlab-dkm.pages.dev, where they are the output of real runs of the 1.0.0 build on a local chain. The `gate`, `severity`, `scope` and `duplicates` screenshots show commands you can run here yourself.
+- **Demo video:** the horizontal cut of the 1.0.0 promo, `docs/demo/auditlab-promo-1920x1080.mp4`. The poster frame is taken from it.
 
 The version string `1.0.0+preflight` marks this build, so output pasted from it is never mistaken for the full lab's.
