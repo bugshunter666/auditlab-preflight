@@ -4,9 +4,9 @@
 
 This repository is the free half of auditlab: four commands that run with no key, no network and no dependencies. The other half, which reads the chain and writes the report, is the paid lab at **https://auditlab-dkm.pages.dev**.
 
-[<img src="docs/demo/poster.jpg" width="760" alt="auditlab in a terminal: the gate blocking a finding">](docs/demo/auditlab-promo-1920x1080.mp4)
-
 **[Watch the demo](docs/demo/auditlab-promo-1920x1080.mp4)**, 70 seconds with sound, 5.9 MB. It runs `claims` against a chain, `gate` blocking a finding so the report is not written, and `callsim` showing the withdrawal the finding is about.
+
+[<img src="docs/demo/poster.jpg" width="760" alt="auditlab in a terminal: the gate blocking a finding">](docs/demo/auditlab-promo-1920x1080.mp4)
 
 ```console
 $ git clone https://github.com/bugshunter666/auditlab-preflight
