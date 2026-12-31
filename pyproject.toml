@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "auditlab-preflight"
-version = "1.0.0+preflight"
+version = "0.1.0"
 description = "The four pre-flight checks from auditlab: scope, duplicates, the gate, and the program's own severity table."
 readme = "README.md"
 requires-python = ">=3.9"
